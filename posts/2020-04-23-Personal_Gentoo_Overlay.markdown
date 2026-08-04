@@ -178,6 +178,14 @@ To do this, you can add the following to a file in your
 
 This will specifically allow the package to be merged, and no other packages/versions.
 
+# Quick Build
+
+You can do this to do a quick pull & build:
+
+```
+emaint sync -r qpfiffer && sudo emerge --ask --quiet reversegpx
+```
+
 # Conclusion
 
 From here, if everything went as planned, you can re-sync your overlay to your

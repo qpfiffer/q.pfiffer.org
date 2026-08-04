@@ -199,6 +199,9 @@ your <code>/etc/porage/package.accept_keywords</code> directory:</p>
 <pre class="/etc/portage/package.accept_keywords/qpfiffer"><code>=www-misc/38-moths-0.4::qpfiffer ~amd64</code></pre>
 <p>This will specifically allow the package to be merged, and no other
 packages/versions.</p>
+<h1 id="quick-build">Quick Build</h1>
+<p>You can do this to do a quick pull &amp; build:</p>
+<pre><code>emaint sync -r qpfiffer &amp;&amp; sudo emerge --ask --quiet reversegpx</code></pre>
 <h1 id="conclusion">Conclusion</h1>
 <p>From here, if everything went as planned, you can re-sync your
 overlay to your gentoo box and then <code>emerge</code> your heart
